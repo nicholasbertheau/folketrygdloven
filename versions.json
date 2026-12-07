@@ -8,9 +8,9 @@
   "count": 2,
   "versions": [
     {
-      "sha": "4e015cee053bcd83b661e148bbf5b5652a7a1d0a",
-      "date": "2026-11-30T18:01:11Z",
-      "message": "Oppdater folketrygdloven data 2026-11-30",
+      "sha": "3c0b701004c3b02dec117d2ac44a169a7069d046",
+      "date": "2026-12-07T18:07:16Z",
+      "message": "Oppdater folketrygdloven data 2026-12-07",
       "files": [
         "folketrygdloven.json",
         "rundskriv_kap20.json",
@@ -18,9 +18,9 @@
       ]
     },
     {
-      "sha": "603e16285edcd16e15f9c82e651c024a0e33d37f",
-      "date": "2026-11-23T17:03:46Z",
-      "message": "Oppdater versjonsmanifest 2026-11-23",
+      "sha": "29b691653afaaff411413e6478ab9450fa24efde",
+      "date": "2026-11-30T18:01:13Z",
+      "message": "Oppdater versjonsmanifest 2026-11-30",
       "files": [
         "folketrygdloven.json",
         "rundskriv_kap20.json",
