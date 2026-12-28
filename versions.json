@@ -8,18 +8,19 @@
   "count": 2,
   "versions": [
     {
-      "sha": "797351f1dda7cb3cfebb5048e5cce3a3630f298e",
-      "date": "2026-12-21T13:58:18Z",
-      "message": "Oppdater folketrygdloven data 2026-12-21",
+      "sha": "bca9e38531d860a77cc75d3adfe61e6ba6939810",
+      "date": "2026-12-28T15:20:35Z",
+      "message": "Oppdater folketrygdloven data 2026-12-28",
       "files": [
+        "folketrygdloven.json",
         "rundskriv_kap20.json",
         "rundskriv_kap12.json"
       ]
     },
     {
-      "sha": "5e1cc45246e2c04462cb66f927564d3238662b6e",
-      "date": "2026-12-15T00:09:08Z",
-      "message": "Oppdater versjonsmanifest 2026-12-15",
+      "sha": "e6362fda3c88c55823905931b8c3aa76a0f3e075",
+      "date": "2026-12-21T13:58:20Z",
+      "message": "Oppdater versjonsmanifest 2026-12-21",
       "files": [
         "folketrygdloven.json",
         "rundskriv_kap20.json",
